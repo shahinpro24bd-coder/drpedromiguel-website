@@ -141,3 +141,21 @@ body .home-about-premium .about-caption-text{text-transform:uppercase;letter-spa
   body .home-about-premium .about-credentials{grid-template-columns:minmax(0,1fr)}
   body .home-about-premium .about-credential+.about-credential{border-top:1px solid var(--line)}
 }
+
+/* About page 10x creative (2026-12-18) */
+body{background:#fffaf1}
+.font-dancing-script{font-family:'Playfair Display',serif!important;font-style:italic;color:#a87c3e!important;letter-spacing:.14em;text-transform:uppercase;font-size:1rem!important}
+h1.mb-4,h1.mb-3,h1.mb-5{font-family:'Playfair Display',serif!important;color:#12203a!important;font-size:clamp(2.2rem,4.6vw,3.6rem)!important;line-height:1.12}
+.display-1{font-family:'Playfair Display',serif!important}
+.profile-section,.practice-section{background:linear-gradient(180deg,#fffaf1,#f6ecd9)!important}
+.qual-card,.membership-card,.cred-custom-card,.testimonial-card{background:#fff!important;border:1px solid rgba(191,148,86,.35)!important;border-radius:24px!important;box-shadow:0 26px 48px -26px rgba(18,32,58,.28);transition:transform .3s ease,box-shadow .3s ease}
+.qual-card:hover,.membership-card:hover,.cred-custom-card:hover,.testimonial-card:hover{transform:translateY(-7px);box-shadow:0 38px 62px -26px rgba(18,32,58,.4)}
+.qual-icon,.membership-icon,.cred-icon-box,.tc-avatar{background:linear-gradient(135deg,#d7b47a,#BF9456)!important;color:#12203a!important;border-radius:18px!important}
+.credential-pill{background:#12203a!important;color:#e8d5ae!important;border-radius:999px!important;padding:8px 16px!important;border:1px solid rgba(215,180,122,.5)}
+.timeline-item{border-left:3px solid #BF9456!important;padding-left:26px!important;position:relative}
+.timeline-item::before{content:'';position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:#BF9456;border:3px solid #fffaf1;box-shadow:0 0 0 2px rgba(191,148,86,.55)}
+.profile-detail{background:#fff;border:1px solid rgba(191,148,86,.35);border-radius:16px;padding:14px 18px}
+.profile-detail .label{color:#a87c3e;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.7rem}
+.profile-detail .value{color:#12203a;font-weight:700}
+.container-fluid.py-5{padding-top:92px!important;padding-bottom:92px!important}
+@media(max-width:767.98px){.container-fluid.py-5{padding-top:60px!important;padding-bottom:60px!important}}
