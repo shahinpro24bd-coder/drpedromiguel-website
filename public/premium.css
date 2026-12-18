@@ -364,3 +364,8 @@ html[dir="rtl"] body .treatments-premium-section .ser16 i{transform:scaleX(-1)}
 body .treatments-premium-section .ser11,
 body .treatments-premium-section .ser13,
 body .treatments-premium-section .ser5{unicode-bidi:plaintext}
+@media(max-width:991px){
+  body .home-about-premium .about-photo{display:flex;flex-direction:column}
+  body .home-about-premium .about-photo img{order:1;object-position:center 18%}
+  body .home-about-premium .about-contact-card{order:2;position:relative!important;inset:auto!important;transform:none!important;margin-top:0}
+}
