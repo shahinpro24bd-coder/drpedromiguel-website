@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as PageRouteImport } from './routes/$page'
 import { Route as AdminRouteImport } from './routes/admin'
+import { Route as ApiChatRouteImport } from './routes/api.chat'
 import { Route as SitePageRouteImport } from './routes/site.$page'
 
 const IndexRoute = IndexRouteImport.update({
@@ -29,6 +30,11 @@ const AdminRoute = AdminRouteImport.update({
   path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiChatRoute = ApiChatRouteImport.update({
+  id: '/api/chat',
+  path: '/api/chat',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SitePageRoute = SitePageRouteImport.update({
   id: '/site/$page',
   path: '/site/$page',
@@ -39,12 +45,14 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$page': typeof PageRoute
   '/admin': typeof AdminRoute
+  '/api/chat': typeof ApiChatRoute
   '/site/$page': typeof SitePageRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$page': typeof PageRoute
   '/admin': typeof AdminRoute
+  '/api/chat': typeof ApiChatRoute
   '/site/$page': typeof SitePageRoute
 }
 export interface FileRoutesById {
@@ -52,20 +60,22 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/$page': typeof PageRoute
   '/admin': typeof AdminRoute
+  '/api/chat': typeof ApiChatRoute
   '/site/$page': typeof SitePageRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/$page' | '/admin' | '/site/$page'
+  fullPaths: '/' | '/$page' | '/admin' | '/api/chat' | '/site/$page'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/$page' | '/admin' | '/site/$page'
-  id: '__root__' | '/' | '/$page' | '/admin' | '/site/$page'
+  to: '/' | '/$page' | '/admin' | '/api/chat' | '/site/$page'
+  id: '__root__' | '/' | '/$page' | '/admin' | '/api/chat' | '/site/$page'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   PageRoute: typeof PageRoute
   AdminRoute: typeof AdminRoute
+  ApiChatRoute: typeof ApiChatRoute
   SitePageRoute: typeof SitePageRoute
 }
 
@@ -92,6 +102,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/chat': {
+      id: '/api/chat'
+      path: '/api/chat'
+      fullPath: '/api/chat'
+      preLoaderRoute: typeof ApiChatRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/site/$page': {
       id: '/site/$page'
       path: '/site/$page'
@@ -106,6 +123,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   PageRoute: PageRoute,
   AdminRoute: AdminRoute,
+  ApiChatRoute: ApiChatRoute,
   SitePageRoute: SitePageRoute,
 }
 export const routeTree = rootRouteImport
