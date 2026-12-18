@@ -43,6 +43,8 @@
     history.push({ role: "assistant", text: g });
   }
   btn.onclick = function () {
+    var b = document.querySelector(".pm-bubble");
+    if (b) b.remove();
     box.classList.toggle("open");
     if (box.classList.contains("open")) { greet(); input.focus(); }
   };
