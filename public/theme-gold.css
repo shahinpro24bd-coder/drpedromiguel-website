@@ -451,3 +451,6 @@ html, body { overflow-anchor: none; }
   height: 96px !important; width: auto !important; max-width: 110px !important;
   filter: none !important; display: block; margin-bottom: 14px;
 }
+
+/* Nav doctor name white on gold */
+.sticky-top .navbar-brand-copy strong { color: #ffffff; }
