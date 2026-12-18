@@ -82,11 +82,6 @@
     greet();
     input.focus();
   };
-  if (!sessionStorage.getItem("pm-chat-greeted")) {
-    setTimeout(function () {
-      sessionStorage.setItem("pm-chat-greeted", "1");
-      bubble.classList.add("show");
-    }, 1800);
-  }
+  setTimeout(function () { bubble.classList.add("show"); }, 1800);
   input.addEventListener("keydown", function (e) { if (e.key === "Enter") send(); });
 })();
