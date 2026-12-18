@@ -86,6 +86,5 @@
     bubble.classList.add("show");
     setTimeout(function () { bubble.classList.remove("show"); }, 3000);
   }, 1800);
-  window.addEventListener("scroll", function () { bubble.classList.remove("show"); }, { passive: true });
   input.addEventListener("keydown", function (e) { if (e.key === "Enter") send(); });
 })();
