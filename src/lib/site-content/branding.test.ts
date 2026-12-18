@@ -6,7 +6,7 @@ import { getContentSnapshot } from "./server";
 
 describe("self-hosted site logo", () => {
   it("uses a bundled public image rather than a hosting-specific proxy", () => {
-    expect(SITE_LOGO_URL).toBe("/img/dr-pedro-logo.png");
+    expect(SITE_LOGO_URL).toBe("/site-icon.png");
     expect(existsSync(resolve("public", SITE_LOGO_URL.slice(1)))).toBe(true);
   });
 
