@@ -1,4 +1,4 @@
-.pm-chat-btn{position:fixed;right:22px;bottom:96px;width:58px;height:58px;border-radius:50%;border:2px solid #BF9456;background:#0b2545;color:#BF9456;font-size:24px;cursor:pointer;z-index:9999;box-shadow:0 10px 28px rgba(11,37,69,.4);transition:transform .25s}
+.pm-chat-btn{position:fixed;right:22px;bottom:96px;height:60px;padding:0 20px 0 8px;border-radius:999px;border:1px solid rgba(191,148,86,.7);background:linear-gradient(135deg,#0b2545,#16407a);color:#fff;cursor:pointer;z-index:9999;box-shadow:0 14px 34px rgba(11,37,69,.45);display:flex;align-items:center;gap:10px;font-family:inherit;transition:transform .25s}
 .pm-chat-btn:hover{transform:translateY(-3px)}
 .pm-chat-btn .pm-ava{position:relative;width:46px;height:46px;border-radius:50%;background:#BF9456;display:flex;align-items:center;justify-content:center}
 .pm-chat-btn .pm-ava img{width:32px;height:32px;object-fit:contain}
@@ -8,7 +8,7 @@
 .pm-chat-btn .pm-label b{font-size:14px;letter-spacing:.02em}
 .pm-chat-btn .pm-label span{font-size:11px;color:#e8cf9f}
 @keyframes pmPulse{0%{transform:scale(.92);opacity:1}70%{transform:scale(1.18);opacity:0}100%{opacity:0}}
-.pm-chat-box{position:fixed;right:22px;bottom:166px;width:min(380px,calc(100vw - 32px));height:min(540px,72vh);background:#fffaf1;border-radius:24px;overflow:hidden;z-index:9999;box-shadow:0 28px 70px rgba(11,37,69,.4);display:none;flex-direction:column;border:1px solid rgba(191,148,86,.55)}
+.pm-chat-box{position:fixed;right:22px;bottom:170px;width:min(380px,calc(100vw - 32px));height:min(540px,72vh);background:#fffaf1;border-radius:24px;overflow:hidden;z-index:9999;box-shadow:0 28px 70px rgba(11,37,69,.4);display:none;flex-direction:column;border:1px solid rgba(191,148,86,.55)}
 .pm-chat-box.open{display:flex;animation:pmUp .3s ease}
 @keyframes pmUp{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
 .pm-chat-head{position:relative;background:linear-gradient(120deg,#0b2545 55%,#BF9456 160%);color:#fff;padding:16px;display:flex;align-items:center;gap:12px;overflow:hidden}
@@ -31,4 +31,4 @@
 .pm-chat-input input{flex:1;border:1px solid rgba(11,37,69,.2);border-radius:999px;padding:11px 16px;font-size:14px;outline:none}
 .pm-chat-input input:focus{border-color:#BF9456;box-shadow:0 0 0 3px rgba(191,148,86,.2)}
 .pm-chat-input button{width:46px;height:46px;border-radius:50%;border:none;background:linear-gradient(135deg,#d9b26f,#BF9456);color:#0b2545;cursor:pointer;font-size:16px;box-shadow:0 8px 18px rgba(191,148,86,.45)}
-@media(max-width:620px){.pm-chat-btn{right:16px;bottom:88px;width:54px;height:54px}.pm-chat-box{right:16px;bottom:154px}}
+@media(max-width:620px){.pm-chat-btn{right:16px;bottom:88px;height:56px}.pm-chat-box{right:16px;bottom:158px}}
