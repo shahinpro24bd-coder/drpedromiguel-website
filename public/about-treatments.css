@@ -23,3 +23,20 @@
 .at-step span{color:#eef2f8;font-size:14.5px;line-height:1.6}
 @media(max-width:900px){.at-grid{grid-template-columns:1fr 1fr}.at-philosophy-in{grid-template-columns:1fr;padding:32px 24px}}
 @media(max-width:600px){.at-grid{grid-template-columns:1fr}}
+.at-philosophy-in{position:relative;overflow:hidden;background:linear-gradient(120deg,#0b2545,#16407a,#0b2545);background-size:220% 220%;animation:atGrad 9s ease infinite}
+.at-philosophy-in::before,.at-philosophy-in::after{content:"";position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+.at-philosophy-in::before{width:340px;height:340px;right:-110px;top:-150px;background:radial-gradient(circle,rgba(191,148,86,.5),transparent 68%);animation:atFloat 7s ease-in-out infinite}
+.at-philosophy-in::after{width:260px;height:260px;left:-90px;bottom:-130px;background:radial-gradient(circle,rgba(232,207,159,.35),transparent 68%);animation:atFloat 9s ease-in-out infinite reverse}
+@keyframes atGrad{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@keyframes atFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(26px)}}
+.at-philosophy-in>div{position:relative;z-index:1}
+.at-philosophy h3{color:#ffffff}
+.at-philosophy h3 em{color:#f3d27a}
+.at-philosophy p{color:#eef2f8}
+.at-step{background:rgba(255,255,255,.1);border:1px solid rgba(243,210,122,.55);transition:.3s;animation:atRise .8s ease both}
+.at-step:nth-child(2){animation-delay:.15s}.at-step:nth-child(3){animation-delay:.3s}.at-step:nth-child(4){animation-delay:.45s}
+.at-step:hover{transform:translateX(8px);background:rgba(255,255,255,.17);border-color:#f3d27a}
+.at-step span{color:#ffffff}
+.at-step b{background:linear-gradient(145deg,#f3d27a,#BF9456);color:#0b2545;box-shadow:0 0 0 0 rgba(243,210,122,.55);animation:atPulse 2.6s infinite}
+@keyframes atRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+@keyframes atPulse{0%{box-shadow:0 0 0 0 rgba(243,210,122,.5)}70%{box-shadow:0 0 0 12px rgba(243,210,122,0)}100%{box-shadow:0 0 0 0 rgba(243,210,122,0)}}
