@@ -36,3 +36,5 @@
 .about-story .credential-pill{background:#12203a!important;color:#e8d5ae!important}
 .about-profile-column .d-flex{background:#12203a!important}
 .about-profile-column .d-flex .px-3 span{color:#d8c9a8!important}
+.about-story .credential-pill{display:inline-flex!important;border-radius:999px!important;padding:9px 17px!important;margin:0 8px 10px 0!important}
+.about-profile-column .d-flex{background:#12203a!important}
