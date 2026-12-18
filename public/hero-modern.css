@@ -27,3 +27,14 @@
 .hero-reference-stat{border-top:1px solid rgba(255,250,241,.34)}
 .hero-reference-stat strong{color:#fff}
 @media(max-width:767.98px){.hero-reference::after{inset:9px;border-radius:26px}}
+
+/* Mobile: solid proof card, no glass wash */
+@media(max-width:767.98px){
+  .hero-reference-proof{background:#fffaf1;border:1px solid rgba(191,148,86,.45);
+    backdrop-filter:none;box-shadow:0 24px 44px -20px rgba(58,36,10,.5)}
+  .hero-reference-proof-heading{color:#a87c3e}
+  .hero-reference-stat{border-top:1px solid rgba(191,148,86,.35)}
+  .hero-reference-stat strong{color:#12203a}
+  .hero-reference-stat span{color:#4a3a22}
+  .hero-reference-location{color:#12203a}
+}
