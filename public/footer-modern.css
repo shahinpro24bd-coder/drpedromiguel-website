@@ -34,3 +34,18 @@
   .footer-wordmark strong{font-size:30px}
   .footer .footer-logo{height:64px!important}
 }
+
+/* Creative footer: CTA band + smile arc */
+.footer-cta{position:relative;z-index:1;text-align:center;padding:72px 24px 8px}
+.footer-cta h3{font-family:'Playfair Display',serif;color:#fff;font-size:clamp(2rem,4.4vw,3.4rem);line-height:1.15;margin:0 auto 14px;max-width:760px}
+.footer-cta h3 em{color:#d7b47a}
+.footer-cta p{color:#cbbfa5;margin:0 auto 28px;max-width:560px;line-height:1.75}
+.footer-cta a{display:inline-flex;align-items:center;gap:12px;background:linear-gradient(135deg,#d7b47a,#BF9456);
+  color:#12203a!important;font-weight:800;text-decoration:none;border-radius:999px;padding:17px 34px;
+  box-shadow:0 24px 44px -16px rgba(191,148,86,.9);transition:transform .25s ease}
+.footer-cta a:hover{transform:translateY(-3px)}
+.footer-smile{width:min(680px,86%);height:120px;margin:34px auto 0;border:3px solid transparent;
+  border-bottom-color:rgba(215,180,122,.75);border-radius:50%;
+  filter:drop-shadow(0 8px 18px rgba(215,180,122,.35))}
+.footer .container{padding-top:44px!important;border-top:1px solid rgba(232,213,174,.22);margin-top:8px}
+@media(max-width:767.98px){.footer-cta{padding:52px 20px 4px}}
