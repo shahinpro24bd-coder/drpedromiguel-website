@@ -1,4 +1,4 @@
-.pm-chat-btn{position:fixed;right:22px;bottom:96px;height:60px;padding:0 20px 0 8px;border-radius:999px;border:1px solid rgba(191,148,86,.7);background:linear-gradient(135deg,#0b2545,#16407a);color:#fff;cursor:pointer;z-index:9999;box-shadow:0 14px 34px rgba(11,37,69,.45);display:flex;align-items:center;gap:10px;font-family:inherit;transition:transform .25s}
+.pm-chat-btn{position:fixed;right:18px;bottom:96px;width:60px;height:60px;border-radius:50%;border:2px solid #d4af37;background:linear-gradient(145deg,#1c2b4a,#0f1c33);color:#f3d27a;cursor:pointer;z-index:99990;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 12px 32px rgba(15,28,51,.45);transition:transform .25s}
 .pm-chat-btn:hover{transform:translateY(-3px)}
 .pm-chat-btn .pm-ava{position:relative;width:46px;height:46px;border-radius:50%;background:#BF9456;display:flex;align-items:center;justify-content:center}
 .pm-chat-btn .pm-ava img{width:32px;height:32px;object-fit:contain}
