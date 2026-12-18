@@ -84,7 +84,7 @@
   };
   setTimeout(function () {
     bubble.classList.add("show");
-    setTimeout(function () { bubble.classList.remove("show"); }, 3000);
+    setTimeout(function () { bubble.classList.remove("show"); }, 5000);
   }, 1800);
   input.addEventListener("keydown", function (e) { if (e.key === "Enter") send(); });
 })();
