@@ -1,0 +1,7 @@
+name = "drpedromiguel"
+compatibility_date = "2026-12-18"
+pages_build_output_dir = "dist"
+
+[[kv_namespaces]]
+binding = "PEDRO_KV"
+id = "31efbafcb59b4ad4820c1703ddc4ef94"
