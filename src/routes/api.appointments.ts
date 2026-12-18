@@ -4,10 +4,15 @@ type KV = {
   get: (k: string) => Promise<string | null>;
   put: (k: string, v: string) => Promise<void>;
 };
-function kv(context: unknown): KV | null {
+async function kv(context: unknown): Promise<KV | null> {
   const c = context as { cloudflare?: { env?: Record<string, unknown> } } | undefined;
   const fromCtx = c?.cloudflare?.env?.["PEDRO_KV"] as KV | undefined;
   if (fromCtx) return fromCtx;
+  try {
+    const mod = await import("cloudflare:workers" as string);
+    const env = (mod as { env?: Record<string, unknown> }).env;
+    if (env?.["PEDRO_KV"]) return env["PEDRO_KV"] as KV;
+  } catch { /* not cloudflare */ }
   const g = globalThis as Record<string, unknown>;
   return (g["PEDRO_KV"] as KV) ?? null;
 }
@@ -17,13 +22,13 @@ export const Route = createFileRoute("/api/appointments")({
   server: {
     handlers: {
       GET: async ({ context }: { context: unknown }) => {
-        const store = kv(context);
+        const store = await kv(context);
         if (!store) return Response.json({ requests: [] });
         const raw = await store.get(KEY);
         return Response.json({ requests: raw ? JSON.parse(raw) : [] });
       },
       POST: async ({ request, context }: { request: Request; context: unknown }) => {
-        const store = kv(context);
+        const store = await kv(context);
         let body: Record<string, string> = {};
         try { body = await request.json(); } catch { /* ignore */ }
         const item = {
