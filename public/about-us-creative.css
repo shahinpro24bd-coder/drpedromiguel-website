@@ -33,3 +33,6 @@
   box-shadow:0 26px 46px -18px rgba(191,148,86,.95);transition:transform .25s ease}
 .about-story .btn-primary:hover{transform:translateY(-3px)}
 @media(max-width:767.98px){.about-story{padding:64px 0!important}}
+.about-story .credential-pill{background:#12203a!important;color:#e8d5ae!important}
+.about-profile-column .d-flex{background:#12203a!important}
+.about-profile-column .d-flex .px-3 span{color:#d8c9a8!important}
