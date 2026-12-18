@@ -64,3 +64,8 @@
 .footer-cta a{background:#12203a;color:#fff!important;box-shadow:0 24px 44px -16px rgba(18,32,58,.75)}
 .footer-smile{border-bottom-color:rgba(18,32,58,.55);filter:none}
 @media(max-width:767.98px){.footer-cta{width:calc(100% - 24px);border-radius:28px;padding:48px 20px 6px;margin-top:40px}}
+
+/* CTA outside footer */
+.footer-cta-wrap{background:linear-gradient(180deg,#fffaf1,#f6ecd9);padding:84px 0 76px}
+.footer-cta-wrap .footer-cta{margin-top:0}
+@media(max-width:767.98px){.footer-cta-wrap{padding:56px 0 52px}}
