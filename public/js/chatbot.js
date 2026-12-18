@@ -4,7 +4,7 @@
   var btn = document.createElement("button");
   btn.className = "pm-chat-btn";
   btn.setAttribute("aria-label", "Chat");
-  btn.innerHTML = '<span class="pm-ava"><img src="/img/pm-logo.png" alt=""><span class="pm-dot"></span></span><span class="pm-label"><b>' + (es ? "Pregúntame" : "Ask me") + '</b><span>' + (es ? "Asistente del Dr. Pedro" : "Dr. Pedro's assistant") + '</span></span>';
+  btn.innerHTML = '<i class="fas fa-comment-dots"></i>';
   var box = document.createElement("div");
   box.className = "pm-chat-box";
   box.innerHTML =
