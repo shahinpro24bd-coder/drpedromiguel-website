@@ -262,7 +262,7 @@
 }
 
 .page-header {
-    background: url(../img/dental-page-header.webp) center center no-repeat;
+    background: url(../img/dental-page-header.webp?v=2) center center no-repeat;
     background-size: cover;
     background-attachment: scroll;
     position: relative;

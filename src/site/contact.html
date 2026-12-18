@@ -1292,8 +1292,9 @@
             // Create WhatsApp URL
             const whatsappURL = `https://api.whatsapp.com/send?phone=${phoneNumber}&text=${encodedMessage}`;
             
-            // Show success notification
-            showNotification('হোয়াটসঅ্যাপে পুনঃনির্দেশিত হচ্ছে...', 'success');
+            // Save directly to website admin database
+            fetch('/api/appointments', {method:'POST', headers:{'content-type':'application/json'}, body: JSON.stringify({name, phone, date, message, page:'contact'})}).catch(()=>{});
+            showNotification(document.documentElement.lang.startsWith('es') ? '¡Cita recibida! Te contactaremos pronto.' : 'Appointment received! We will contact you soon.', 'success');
             
             // Open WhatsApp in a new tab after a short delay
             setTimeout(() => {

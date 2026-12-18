@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as PageRouteImport } from './routes/$page'
 import { Route as AdminRouteImport } from './routes/admin'
+import { Route as ApiAppointmentsRouteImport } from './routes/api.appointments'
 import { Route as ApiChatRouteImport } from './routes/api.chat'
 import { Route as SitePageRouteImport } from './routes/site.$page'
 
@@ -30,6 +31,11 @@ const AdminRoute = AdminRouteImport.update({
   path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiAppointmentsRoute = ApiAppointmentsRouteImport.update({
+  id: '/api/appointments',
+  path: '/api/appointments',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiChatRoute = ApiChatRouteImport.update({
   id: '/api/chat',
   path: '/api/chat',
@@ -45,6 +51,7 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/$page': typeof PageRoute
   '/admin': typeof AdminRoute
+  '/api/appointments': typeof ApiAppointmentsRoute
   '/api/chat': typeof ApiChatRoute
   '/site/$page': typeof SitePageRoute
 }
@@ -52,6 +59,7 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/$page': typeof PageRoute
   '/admin': typeof AdminRoute
+  '/api/appointments': typeof ApiAppointmentsRoute
   '/api/chat': typeof ApiChatRoute
   '/site/$page': typeof SitePageRoute
 }
@@ -60,21 +68,42 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/$page': typeof PageRoute
   '/admin': typeof AdminRoute
+  '/api/appointments': typeof ApiAppointmentsRoute
   '/api/chat': typeof ApiChatRoute
   '/site/$page': typeof SitePageRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/$page' | '/admin' | '/api/chat' | '/site/$page'
+  fullPaths:
+    | '/'
+    | '/$page'
+    | '/admin'
+    | '/api/appointments'
+    | '/api/chat'
+    | '/site/$page'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/$page' | '/admin' | '/api/chat' | '/site/$page'
-  id: '__root__' | '/' | '/$page' | '/admin' | '/api/chat' | '/site/$page'
+  to:
+    | '/'
+    | '/$page'
+    | '/admin'
+    | '/api/appointments'
+    | '/api/chat'
+    | '/site/$page'
+  id:
+    | '__root__'
+    | '/'
+    | '/$page'
+    | '/admin'
+    | '/api/appointments'
+    | '/api/chat'
+    | '/site/$page'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   PageRoute: typeof PageRoute
   AdminRoute: typeof AdminRoute
+  ApiAppointmentsRoute: typeof ApiAppointmentsRoute
   ApiChatRoute: typeof ApiChatRoute
   SitePageRoute: typeof SitePageRoute
 }
@@ -102,6 +131,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/appointments': {
+      id: '/api/appointments'
+      path: '/api/appointments'
+      fullPath: '/api/appointments'
+      preLoaderRoute: typeof ApiAppointmentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/chat': {
       id: '/api/chat'
       path: '/api/chat'
@@ -123,6 +159,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   PageRoute: PageRoute,
   AdminRoute: AdminRoute,
+  ApiAppointmentsRoute: ApiAppointmentsRoute,
   ApiChatRoute: ApiChatRoute,
   SitePageRoute: SitePageRoute,
 }

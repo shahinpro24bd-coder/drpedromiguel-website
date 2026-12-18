@@ -81,6 +81,14 @@ export function AdminDashboard({
     setServices(load(KEYS.services, DEFAULT_SERVICES));
     setFaqs(load(KEYS.faqs, DEFAULT_FAQS));
     setRequests(load(KEYS.requests, []));
+    fetch("/api/appointments").then((r) => r.json()).then((data) => {
+      if (Array.isArray(data.requests) && data.requests.length) {
+        setRequests((prev) => {
+          const ids = new Set(prev.map((r) => r.id));
+          return [...data.requests.filter((r: AppointmentRequest) => !ids.has(r.id)), ...prev];
+        });
+      }
+    }).catch(() => {});
   }, []);
 
   function persist<T>(key: string, value: T) {
