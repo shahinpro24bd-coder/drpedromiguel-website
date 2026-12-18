@@ -184,3 +184,4 @@ h1.mb-4,h1.mb-3,h1.mb-5{font-family:'Playfair Display',serif!important;color:#12
 .qual-card,.membership-card,.cred-custom-card{border-top:4px solid #BF9456!important}
 .membership-name,.cred-title{font-family:'Playfair Display',serif;color:#12203a}
 @media(max-width:767.98px){.page-header{padding:76px 0 64px!important}}
+.page-header::after{background:transparent!important;opacity:0!important}
