@@ -54,3 +54,5 @@
 .about-story .credential-pill{background:rgba(255,250,241,.08)!important;border:1px solid rgba(215,180,122,.6)!important;color:#fffaf1!important}
 .about-story .credential-pill:hover{background:#BF9456!important;color:#12203a!important}
 @media(max-width:991.98px){.about-intro-row{flex-direction:column}}
+body div.container-fluid.about-story{background-color:#0c1729!important;
+  background-image:radial-gradient(760px 480px at 8% 0%,rgba(191,148,86,.34),transparent 62%),linear-gradient(150deg,#16263f,#0c1729 70%)!important}
