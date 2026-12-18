@@ -1,0 +1,36 @@
+/* Footer 10x redesign */
+.footer{
+  background:
+    radial-gradient(760px 420px at 88% 0%,rgba(191,148,86,.24),transparent 60%),
+    radial-gradient(560px 380px at 2% 108%,rgba(191,148,86,.14),transparent 62%),
+    linear-gradient(155deg,#16263f 0%,#0e1a2e 55%,#081120 100%)!important;
+  border-top:3px solid #BF9456;color:#cbbfa5!important;margin-top:0!important;
+  padding:0!important;position:relative;overflow:hidden}
+.footer::before{content:'PEDRO MIGUEL';position:absolute;right:-10px;bottom:-28px;z-index:0;
+  font-family:'Playfair Display',serif;font-weight:700;font-size:clamp(4.5rem,10vw,9rem);line-height:1;
+  color:transparent;-webkit-text-stroke:1px rgba(232,213,174,.13);pointer-events:none;white-space:nowrap}
+.footer .container{position:relative;z-index:1;padding-top:76px!important;padding-bottom:34px!important}
+.footer .navbar-brand{display:flex;align-items:center;gap:16px;margin-bottom:26px}
+.footer .footer-logo{height:84px!important;margin:0!important}
+.footer-wordmark strong{font-size:40px}
+.footer-wordmark small{color:#d7b47a}
+.footer-about-title{font-family:'Playfair Display',serif;color:#fff;font-size:1.3rem;margin-bottom:14px}
+.footer-about-copy{color:#cbbfa5;line-height:1.8}
+.footer-about-credentials{color:#e8d5ae;border-left:2px solid #BF9456;padding-left:16px;line-height:1.9}
+.footer p{color:#cbbfa5}
+.footer p i{color:#d7b47a}
+.footer .btn-sm-square{width:46px;height:46px;border-radius:50%!important;display:grid;place-items:center;
+  background:rgba(255,250,241,.07)!important;border:1px solid rgba(232,213,174,.5)!important;color:#fff!important;
+  transition:all .25s ease}
+.footer .btn-sm-square:hover{background:#BF9456!important;color:#12203a!important;transform:translateY(-3px)}
+.footer h5.text-primary{font-family:'Playfair Display',serif;color:#fff!important;font-size:1.25rem;
+  padding-bottom:12px;border-bottom:1px solid rgba(232,213,174,.35)}
+.footer .btn-link{display:block;color:#cbbfa5!important;text-decoration:none;padding:7px 0;
+  transition:all .22s ease}
+.footer .btn-link:hover{color:#fff!important;padding-left:10px}
+.footer .copyright,.footer .container-fluid.copyright{background:transparent!important}
+@media(max-width:767.98px){
+  .footer .container{padding-top:52px!important}
+  .footer-wordmark strong{font-size:30px}
+  .footer .footer-logo{height:64px!important}
+}
