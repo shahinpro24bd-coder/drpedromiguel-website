@@ -439,3 +439,15 @@ html, body { overflow-anchor: none; }
 .sticky-top .navbar-brand-copy small { color: #c9a15c; }
 @media (max-width: 991.98px) { .sticky-top .brand-logo { height: 46px !important; max-width: 50px; } }
 .footer-logo { height: 92px; width: auto; object-fit: contain; margin-bottom: 14px; }
+
+/* Nav brand background: brand gold */
+.sticky-top .navbar-brand { background: #BF9456; border-color: rgba(255,250,241,.35); box-shadow: 0 10px 22px rgba(118,84,43,.25); }
+.sticky-top .navbar-brand-copy strong { color: #12203a; }
+.sticky-top .navbar-brand-copy small { color: #fffaf1; }
+
+/* Footer logo visible on dark footer */
+.footer .navbar-brand img.footer-logo {
+  background: transparent !important; padding: 0 !important; border-radius: 0;
+  height: 96px !important; width: auto !important; max-width: 110px !important;
+  filter: none !important; display: block; margin-bottom: 14px;
+}
