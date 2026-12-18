@@ -1,0 +1,32 @@
+/* Hero 10x modern — same layout, elevated */
+.hero-reference{
+  background:
+    radial-gradient(820px 480px at 76% 6%,rgba(255,241,216,.5),transparent 60%),
+    radial-gradient(640px 460px at 6% 98%,rgba(92,60,22,.34),transparent 62%),
+    linear-gradient(130deg,#9a743c 0%,#BF9456 46%,#cfa96c 78%,#ab8043 100%);
+  box-shadow:0 38px 74px -34px rgba(92,60,22,.55),inset 0 1px 0 rgba(255,250,241,.45);
+}
+.hero-reference::before{content:'';position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(520px 520px at 53% 48%,rgba(255,250,241,.26),transparent 66%);}
+.hero-reference::after{content:'';position:absolute;inset:13px;z-index:5;pointer-events:none;
+  border:1px solid rgba(255,250,241,.32);border-radius:34px;}
+.hero-reference-word{color:transparent;-webkit-text-stroke:1.5px rgba(255,250,241,.6);text-shadow:none;letter-spacing:.03em}
+.hero-reference-orbit{border-color:rgba(255,250,241,.38)}
+.hero-reference-doctor{filter:drop-shadow(0 30px 30px rgba(58,36,10,.4))}
+.hero-reference-kicker{background:rgba(18,32,58,.30);border:1px solid rgba(255,250,241,.45);
+  backdrop-filter:blur(8px);letter-spacing:.16em}
+.hero-reference-copy h1{text-shadow:0 16px 40px rgba(72,44,12,.32)}
+.hero-reference-copy h1 span{color:#ffe9c4}
+.hero-reference-role{letter-spacing:.1em}
+.hero-reference-description{color:rgba(255,250,241,.94)}
+.hero-reference-cta{box-shadow:0 20px 38px -14px rgba(58,36,10,.55);transition:transform .25s ease,box-shadow .25s ease}
+.hero-reference-cta:hover{transform:translateY(-2px);box-shadow:0 26px 44px -14px rgba(58,36,10,.6)}
+.hero-reference-proof{background:rgba(255,250,241,.13);border:1px solid rgba(255,250,241,.42);
+  border-radius:24px;padding:22px 24px;backdrop-filter:blur(14px) saturate(1.15);
+  box-shadow:0 28px 54px -24px rgba(58,36,10,.5)}
+.hero-reference-stat{border-top:1px solid rgba(255,250,241,.32)}
+.hero-reference-stat strong{color:#fff}
+@media(max-width:767.98px){
+  .hero-reference::after{inset:9px;border-radius:26px}
+  .hero-reference-proof{background:rgba(255,250,241,.13)}
+}
