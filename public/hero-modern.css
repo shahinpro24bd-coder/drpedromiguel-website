@@ -53,3 +53,9 @@
   .hero-float-3{left:24px;bottom:26%}
   .hero-smile-arc{width:460px;height:280px;bottom:-150px;left:50%}
 }
+
+/* Big tooth directly behind the doctor */
+.hero-tooth-watermark{right:auto;left:53%;top:54%;transform:translate(-50%,-50%);
+  font-size:640px;-webkit-text-stroke:2.5px rgba(255,250,241,.5)}
+@media(max-width:1100px){.hero-tooth-watermark{left:60%;font-size:520px}}
+@media(max-width:767.98px){.hero-tooth-watermark{left:50%;top:72%;font-size:400px}}
