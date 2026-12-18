@@ -392,3 +392,24 @@ html, body { overflow-anchor: none; }
   .sticky-top .navbar-brand { width: 150px; height: 60px; }
   .sticky-top .navbar-brand img { height: 46px !important; max-width: 132px; }
 }
+
+/* White logo box (new design) */
+.sticky-top .navbar-brand {
+  width: 228px; height: 74px; padding: 6px 12px !important;
+  background: #ffffff; border: 1px solid rgba(168,124,62,.35);
+  box-shadow: 0 10px 22px rgba(90,64,28,.14);
+}
+.sticky-top .navbar-brand img { height: 60px !important; max-width: 206px; }
+@media (max-width: 991.98px) {
+  .sticky-top .navbar-brand { width: 168px; height: 62px; }
+  .sticky-top .navbar-brand img { height: 48px !important; max-width: 148px; }
+}
+/* Hero doctor: larger, grounded */
+.hero-reference-doctor { width: min(43%, 560px); max-height: 90%; left: 52.5%; }
+.footer .navbar-brand img {
+  background: #ffffff; border-radius: 16px; padding: 10px 16px;
+  box-sizing: content-box;
+}
+@media (max-width: 767.98px) {
+  .hero-reference-doctor { width: min(80%, 350px); max-height: 52%; left: 50%; }
+}
