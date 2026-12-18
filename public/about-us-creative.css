@@ -38,3 +38,19 @@
 .about-profile-column .d-flex .px-3 span{color:#d8c9a8!important}
 .about-story .credential-pill{display:inline-flex!important;border-radius:999px!important;padding:9px 17px!important;margin:0 8px 10px 0!important}
 .about-profile-column .d-flex{background:#12203a!important}
+
+/* About Us different concept: dark navy reversed */
+.about-story{background:radial-gradient(760px 480px at 8% 0%,rgba(191,148,86,.34),transparent 62%),
+  linear-gradient(150deg,#16263f,#0c1729 70%)!important}
+.about-story::before{content:'DMD';-webkit-text-stroke:1.5px rgba(232,213,174,.22)}
+.about-intro-row{flex-direction:row-reverse}
+.about-story h1.mb-4{color:#fffaf1!important}
+.about-story .font-dancing-script{color:#d7b47a!important}
+.about-story .text-primary.fw-bold{color:#e8d5ae!important}
+.about-story p.mb-4{color:#d8c9a8}
+.about-story h5{color:#fffaf1}
+.about-story .badge{background:rgba(215,180,122,.16)!important;color:#e8d5ae!important}
+.about-img-responsive{border-radius:34px 999px 34px 34px!important}
+.about-story .credential-pill{background:rgba(255,250,241,.08)!important;border:1px solid rgba(215,180,122,.6)!important;color:#fffaf1!important}
+.about-story .credential-pill:hover{background:#BF9456!important;color:#12203a!important}
+@media(max-width:991.98px){.about-intro-row{flex-direction:column}}
