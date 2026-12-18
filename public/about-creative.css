@@ -159,3 +159,28 @@ h1.mb-4,h1.mb-3,h1.mb-5{font-family:'Playfair Display',serif!important;color:#12
 .profile-detail .value{color:#12203a;font-weight:700}
 .container-fluid.py-5{padding-top:92px!important;padding-bottom:92px!important}
 @media(max-width:767.98px){.container-fluid.py-5{padding-top:60px!important;padding-bottom:60px!important}}
+
+/* About rebuilt in home style */
+.page-header{position:relative;overflow:hidden;margin-bottom:0!important;
+  background:radial-gradient(760px 420px at 88% 0%,rgba(255,244,220,.55),transparent 60%),
+  linear-gradient(128deg,#a87c3e 0%,#BF9456 48%,#d2ab6e 100%)!important;padding:110px 0 96px!important}
+.page-header::before{content:'ABOUT';position:absolute;right:-10px;bottom:-30px;
+  font-family:'Work Sans',sans-serif;font-weight:800;font-size:clamp(6rem,14vw,12rem);line-height:1;
+  color:transparent;-webkit-text-stroke:1.5px rgba(255,250,241,.35);pointer-events:none}
+.page-header .display-1{color:#12203a!important;font-size:clamp(3rem,7vw,5.6rem)!important;position:relative;z-index:1}
+.page-header .breadcrumb{position:relative;z-index:1}
+.page-header .breadcrumb-item,.page-header .breadcrumb-item a{color:#12203a!important;font-weight:700;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem}
+.about-story{background:linear-gradient(180deg,#fffaf1,#f6ecd9)}
+.about-img-responsive{border-radius:999px 999px 32px 32px!important;border:3px solid #BF9456;
+  box-shadow:0 40px 70px -30px rgba(18,32,58,.45);width:100%;height:auto;object-fit:cover}
+.about-profile-column .d-flex{background:#12203a!important;border:1px solid rgba(215,180,122,.55)!important;
+  border-radius:22px!important;color:#fffaf1;overflow:hidden}
+.about-profile-column .d-flex h3{color:#fff!important;font-family:'Playfair Display',serif}
+.about-profile-column .d-flex span{color:#d8c9a8}
+.about-profile-column .btn-square{background:linear-gradient(135deg,#d7b47a,#BF9456)!important}
+.about-story .badge{background:rgba(191,148,86,.16)!important;border-color:#BF9456!important;color:#12203a!important}
+.text-primary.fw-bold{color:#a87c3e!important;letter-spacing:.04em}
+.container-fluid.py-5:nth-of-type(even){background:#fff}
+.qual-card,.membership-card,.cred-custom-card{border-top:4px solid #BF9456!important}
+.membership-name,.cred-title{font-family:'Playfair Display',serif;color:#12203a}
+@media(max-width:767.98px){.page-header{padding:76px 0 64px!important}}
