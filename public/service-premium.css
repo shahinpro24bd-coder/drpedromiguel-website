@@ -598,3 +598,5 @@ body.service-premium .ser5{unicode-bidi:plaintext}
 .ser7.open .ser14{max-height:300px}
 .ser15{font-size:13.5px;line-height:1.65;color:#5a6a80;padding-top:8px}
 .ser16{cursor:pointer}
+body .treatments-premium-section .ser16{border:none;border-top:1px solid var(--line);border-radius:0;justify-content:space-between;width:100%}
+body .treatments-premium-section .ser18{display:none}
