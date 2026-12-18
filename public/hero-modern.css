@@ -84,3 +84,10 @@
   50%{transform:translate(-50%,-53%) scale(1.035)}
 }
 @media(prefers-reduced-motion:reduce){.hero-tooth-watermark{animation:none}}
+
+/* Different tooth: PM implant-tooth logo behind doctor */
+.hero-tooth-watermark{font-size:0;color:transparent;filter:none}
+.hero-tooth-watermark img{width:620px;max-width:none;display:block;opacity:.5;
+  filter:drop-shadow(0 30px 52px rgba(58,36,10,.42)) drop-shadow(0 0 34px rgba(255,244,220,.45))}
+@media(max-width:1100px){.hero-tooth-watermark img{width:520px}}
+@media(max-width:767.98px){.hero-tooth-watermark img{width:400px}}
