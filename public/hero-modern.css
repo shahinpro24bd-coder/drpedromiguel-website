@@ -74,3 +74,13 @@
   filter:drop-shadow(0 26px 46px rgba(58,36,10,.30))}
 @media(max-width:1100px){.hero-tooth-watermark{font-size:500px}}
 @media(max-width:767.98px){.hero-tooth-watermark{font-size:380px}}
+
+/* Bold animated tooth */
+.hero-tooth-watermark{color:rgba(255,252,246,.42);
+  filter:drop-shadow(0 30px 52px rgba(58,36,10,.42)) drop-shadow(0 0 34px rgba(255,244,220,.45));
+  animation:heroToothPulse 4.5s ease-in-out infinite}
+@keyframes heroToothPulse{
+  0%,100%{transform:translate(-50%,-50%) scale(1)}
+  50%{transform:translate(-50%,-53%) scale(1.035)}
+}
+@media(prefers-reduced-motion:reduce){.hero-tooth-watermark{animation:none}}
