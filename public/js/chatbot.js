@@ -4,20 +4,27 @@
   var btn = document.createElement("button");
   btn.className = "pm-chat-btn";
   btn.setAttribute("aria-label", "Chat");
-  btn.innerHTML = '<i class="fas fa-comment-dots"></i>';
+  btn.innerHTML = '<span class="pm-ava"><img src="/img/pm-logo.png" alt=""><span class="pm-dot"></span></span><span class="pm-label"><b>' + (es ? "Pregúntame" : "Ask me") + '</b><span>' + (es ? "Asistente del Dr. Pedro" : "Dr. Pedro's assistant") + '</span></span>';
   var box = document.createElement("div");
   box.className = "pm-chat-box";
   box.innerHTML =
     '<div class="pm-chat-head"><img src="/img/pm-logo.png" alt=""><div><strong>Dr. Pedro Miguel</strong><span>' +
     (es ? "Asistente en línea" : "Online assistant") +
     '</span></div><button class="pm-chat-close" aria-label="Close">&times;</button></div>' +
-    '<div class="pm-chat-msgs"></div>' +
+    '<div class="pm-chat-msgs"></div><div class="pm-chips"></div>' +
     '<div class="pm-chat-input"><input type="text" placeholder="' +
     (es ? "Escribe tu pregunta..." : "Type your question...") +
     '"><button aria-label="Send"><i class="fas fa-paper-plane"></i></button></div>';
   document.body.appendChild(btn);
   document.body.appendChild(box);
   var msgs = box.querySelector(".pm-chat-msgs");
+  var chips = box.querySelector(".pm-chips");
+  (es ? ["Implantes dentales", "Me duele un diente", "Quiero una cita"] : ["Dental implants", "My tooth hurts", "Book appointment"]).forEach(function (c) {
+    var b = document.createElement("button");
+    b.textContent = c;
+    b.onclick = function () { input.value = c; send(); };
+    chips.appendChild(b);
+  });
   var input = box.querySelector("input");
   function add(text, who) {
     var d = document.createElement("div");
@@ -30,8 +37,8 @@
   function greet() {
     if (history.length) return;
     var g = es
-      ? "¡Hola! Soy el asistente del Dr. Pedro Miguel 😊 ¿En qué puedo ayudarte hoy? Implantes, diseño de sonrisa, dolor dental..."
-      : "Hi! I'm Dr. Pedro Miguel's assistant 😊 How can I help you today? Implants, smile design, tooth pain...";
+      ? "¡Hola! 👋 Soy el asistente del Dr. Pedro Miguel. ¿Qué te gustaría saber? Puedo ayudarte con implantes, diseño de sonrisa, dolor dental o agendar tu cita 😊"
+      : "Hi there! 👋 I'm Dr. Pedro Miguel's assistant. What would you like to know? I can help with implants, smile design, tooth pain, or booking your appointment 😊";
     add(g, "bot");
     history.push({ role: "assistant", text: g });
   }
@@ -64,5 +71,12 @@
       });
   }
   box.querySelector(".pm-chat-input button").onclick = send;
+  if (!sessionStorage.getItem("pm-chat-greeted")) {
+    setTimeout(function () {
+      sessionStorage.setItem("pm-chat-greeted", "1");
+      box.classList.add("open");
+      greet();
+    }, 2500);
+  }
   input.addEventListener("keydown", function (e) { if (e.key === "Enter") send(); });
 })();
