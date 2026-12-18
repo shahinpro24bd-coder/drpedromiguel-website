@@ -71,6 +71,17 @@
       });
   }
   box.querySelector(".pm-chat-input button").onclick = send;
+  if (window.visualViewport) {
+    var syncKb = function () {
+      var vh = window.visualViewport.height;
+      box.style.setProperty("--pm-vh", vh + "px");
+      box.classList.toggle("kb", window.innerHeight - vh > 120);
+      msgs.scrollTop = msgs.scrollHeight;
+    };
+    window.visualViewport.addEventListener("resize", syncKb);
+    input.addEventListener("focus", function () { setTimeout(syncKb, 300); });
+    input.addEventListener("blur", function () { box.classList.remove("kb"); });
+  }
   var bubble = document.createElement("div");
   bubble.className = "pm-bubble";
   bubble.innerHTML = (es ? "¡Hola! 👋 ¿Qué te gustaría saber?" : "Hi! 👋 What would you like to know?") + '<button aria-label="Close">&times;</button>';

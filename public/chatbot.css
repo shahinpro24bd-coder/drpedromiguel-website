@@ -38,3 +38,7 @@
 .pm-bubble button{position:absolute;top:4px;right:8px;background:none;border:none;color:#8a7a4a;font-size:16px;cursor:pointer;line-height:1}
 @keyframes pmBob{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
 @media(max-width:620px){.pm-bubble{right:86px;bottom:100px}}
+@media(max-width:620px){
+  .pm-chat-box{height:min(540px,calc(100dvh - 170px));max-height:calc(100dvh - 170px)}
+  .pm-chat-box.kb{bottom:12px;height:calc(var(--pm-vh,100dvh) - 24px);max-height:calc(var(--pm-vh,100dvh) - 24px)}
+}
