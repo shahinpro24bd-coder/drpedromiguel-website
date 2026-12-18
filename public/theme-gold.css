@@ -426,3 +426,16 @@ html, body { overflow-anchor: none; }
 .footer-wordmark { display: grid; line-height: 1.2; margin-bottom: 1rem; }
 .footer-wordmark strong { font-family: 'Playfair Display', serif; font-size: 34px; font-weight: 700; color: #ffffff; }
 .footer-wordmark small { margin-top: 4px; font-size: 11px; font-weight: 700; letter-spacing: .26em; text-transform: uppercase; color: #c9a15c; }
+
+/* PM logo (user supplied, background removed) on navy brand box */
+.sticky-top .navbar-brand {
+  background: #12203a; border: 1px solid rgba(201,161,92,.45);
+  box-shadow: 0 10px 22px rgba(18,32,58,.28);
+  gap: 12px; justify-content: center;
+}
+.sticky-top .brand-logo { height: 54px !important; width: auto !important; max-width: 58px; object-fit: contain; }
+.sticky-top .navbar-brand-copy { text-align: left; }
+.sticky-top .navbar-brand-copy strong { color: #ffffff; }
+.sticky-top .navbar-brand-copy small { color: #c9a15c; }
+@media (max-width: 991.98px) { .sticky-top .brand-logo { height: 46px !important; max-width: 50px; } }
+.footer-logo { height: 92px; width: auto; object-fit: contain; margin-bottom: 14px; }
