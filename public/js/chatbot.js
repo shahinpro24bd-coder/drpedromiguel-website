@@ -122,7 +122,7 @@
     fetch("/api/chat", {
       method: "POST",
       headers: { "content-type": "application/json" },
-      body: JSON.stringify({ messages: history.slice(-6), lang: es ? "es" : "en", stream: true }),
+      body: JSON.stringify({ messages: history.slice(-6), lang: es ? "es" : "en" }),
       signal: ctrl ? ctrl.signal : undefined,
     })
       .then(function (r) {
