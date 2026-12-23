@@ -54,7 +54,7 @@
   function localAnswer(q) {
     var s = q.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
     if (!s || s.length > 160) return null;
-    if (/\b(diabetes|embaraz|pregnan|medic|alerg|allerg|fiebre|fever|hinch|swell|sangr|bleed|infeccion|infection|garantia|guarantee|descuento|discount|compar|versus|despues de|after my|ayer|yesterday|seguro|insurance|financ|por que|why|diferencia|difference|riesgo|risk)\b/.test(s)) return null;
+    if (/\b(diabetes|embaraz|pregnan|medic|alerg|allerg|fiebre|fever|hinch|swell|sangr|bleed|infeccion|infection|garantia|guarantee|descuento|discount|compar|versus|despues de|after my|ayer|yesterday|seguro|insurance|financ|por que|why|diferencia|difference|riesgo|risk|grind|brux|rechino|aprieto|break|romper|recommend|recomienda|instead|noche|night|miedo|afraid|scared)\b/.test(s)) return null;
     if (/^(y|pero|entonces|eso|ese|esa|and|but|so|that|it|what about|how about)\b/.test(s)) return null;
     function has() { for (var i = 0; i < arguments.length; i++) if (s.indexOf(arguments[i]) > -1) return true; return false; }
     var WA = "+1 954-372-3940";
@@ -107,9 +107,12 @@
     var typing = add(es ? "Escribiendo..." : "Typing...", "bot typing");
     var ctrl = window.AbortController ? new AbortController() : null;
     var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 9000);
+    // If no AI words arrive within 5.5s, stop waiting and show a useful answer.
+    var slowTimer = setTimeout(function () { if (!shown.trim() && ctrl) ctrl.abort(); }, 5500);
     var shown = "";
     function finish(reply) {
       clearTimeout(timer);
+      clearTimeout(slowTimer);
       var text = (reply || "").trim() || (es ? "Perdón, algo falló. Escríbenos por WhatsApp al +1 954-372-3940." : "Sorry, something failed. Message us on WhatsApp at +1 954-372-3940.");
       typing.className = "pm-msg bot";
       typing.textContent = text;
